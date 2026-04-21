@@ -1,0 +1,17 @@
+{
+  "pollIntervalMs": 15000,
+  "rpcUrl": "https://eth-mainnet.g.alchemy.com/v2/your-key",
+  "gas": {
+    "mode": "preset",
+    "preset": "normal"
+  },
+  "collections": [
+    {
+      "slug": "golden-mane-garden",
+      "chain": "ethereum",
+      "enabled": true,
+      "maxPriceEth": 0.03,
+      "quantity": 1
+    }
+  ]
+}
